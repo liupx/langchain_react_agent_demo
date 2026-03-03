@@ -38,7 +38,6 @@
 ### 1. 克隆项目
 
 ```bash
-cd ~/liupx/github
 git clone https://github.com/yourusername/langchain_react_agent_demo.git
 cd langchain_react_agent_demo
 ```
@@ -70,19 +69,19 @@ uv run python main.py
 
 ## 环境变量
 
-| 变量名 | 说明 | 默认值 |
-|--------|------|--------|
-| `DEEPSEEK_API_KEY` | DeepSeek API Key | - |
-| `DEEPSEEK_BASE_URL` | API 基础 URL | `https://api.deepseek.com/v1` |
-| `DEEPSEEK_MODEL` | 模型名称 | `deepseek-chat` |
+| 变量名              | 说明             | 默认值                        |
+| ------------------- | ---------------- | ----------------------------- |
+| `DEEPSEEK_API_KEY`  | DeepSeek API Key | -                             |
+| `DEEPSEEK_BASE_URL` | API 基础 URL     | `https://api.deepseek.com/v1` |
+| `DEEPSEEK_MODEL`    | 模型名称         | `deepseek-chat`               |
 
 如需使用 OpenAI，请设置以下变量：
 
-| 变量名 | 说明 | 默认值 |
-|--------|------|--------|
-| `OPENAI_API_KEY` | OpenAI API Key | - |
-| `OPENAI_BASE_URL` | API 基础 URL | `https://api.openai.com/v1` |
-| `OPENAI_MODEL` | 模型名称 | `gpt-4o-mini` |
+| 变量名            | 说明           | 默认值                      |
+| ----------------- | -------------- | --------------------------- |
+| `OPENAI_API_KEY`  | OpenAI API Key | -                           |
+| `OPENAI_BASE_URL` | API 基础 URL   | `https://api.openai.com/v1` |
+| `OPENAI_MODEL`    | 模型名称       | `gpt-4o-mini`               |
 
 ## 代码结构
 
